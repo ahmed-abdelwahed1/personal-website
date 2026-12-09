@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
-import ExperienceSection from "@/components/ExperienceSection";
+import ExperienceSection, { type ExperienceItem } from "@/components/ExperienceSection";
 import SkillsSection from "@/components/SkillsSection";
 import VolunteeringSection from "@/components/VolunteeringSection";
 import EducationSection from "@/components/EducationSection";
@@ -89,16 +89,28 @@ const arabicHero = {
   cvFile: "/ahmed-abdelwahed-cv.pdf",
 };
 
-const arabicExperience = [
+const arabicExperience: ExperienceItem[] = [
   {
     order: 1,
-    jobTitle: "Junior Data Engineer",
     company: "Cyan Group",
-    location: "Remote, Kuwait",
-    dateRange: "January 2026 – Present",
-    description:
-      "تصميم مخططات قواعد بيانات PostgreSQL عالية الكفاءة (عبر Supabase) لإدارة تدفقات الطلبات المعقدة، وأتمتة حركة البيانات بين مراحل المخزون والإنتاج، وبناء قواعد التحقق من جودة البيانات لضمان دقة التتبع اللحظي ودعم اتخاذ القرار.",
+    employmentType: "Part-time",
+    location: "Kuwait · Remote",
+    dateRange: "January 2025 – Present",
     logo: "/images/logos/logo.svg",
+    steps: [
+      {
+        jobTitle: "Data Engineer",
+        dateRange: "April 2026 – Present",
+        description:
+          "هندسة ونمذجة البيانات: تصميم البنية المعمارية الشاملة لبيانات نظام Cyan ERP المحلي باستخدام PostgreSQL، ونمذجة تدفقات طلبات المطبعة المعقدة لرقمنة عمليات الشركة.\n\nأتمتة الأنظمة وتقارير XBRL: تطوير خطوط تدفق بيانات مؤتمتة تربط بين المخزون، وتتبع مراحل الإنتاج المتعددة، وإنشاء التقارير المالية المتوافقة مع معيار XBRL.\n\nحوكمة جودة البيانات والقيادة التقنية: وضع قواعد تحقق شاملة على مستوى الإنتاج لضمان بيانات لحظية جاهزة لاتخاذ القرار للإدارة، مع قيادة قرارات البنية التقنية وتنسيق معايير البيانات عبر الفريق الهندسي.",
+      },
+      {
+        jobTitle: "Junior Data Engineer",
+        dateRange: "January 2025 – April 2026",
+        description:
+          "إدارة بيانات نظام ERP: إدارة وصيانة مجموعات البيانات التشغيلية اليومية ضمن نظام ERP المدفوع من طرف ثالث، لضمان دقة تتبع طلبات المطبعة والمخزون وسجلات الإنتاج.\n\nجودة البيانات والتحقق: تأسيس قواعد أساسية للتحقق من البيانات وتنظيفها ضمن تدفقات نظام ERP القديم للقضاء على التضارب وتحسين موثوقية التقارير.\n\nالأتمتة والتحضير للانتقال: تطوير نصوص برمجية بلغة Python لأتمتة عمليات تصدير البيانات الدورية والمطابقة، مع توثيق وتحليل تدفقات النظام القديم تمهيداً للانتقال إلى المنصة الداخلية.",
+      },
+    ],
   },
   {
     order: 2,

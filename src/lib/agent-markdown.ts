@@ -53,10 +53,19 @@ export function getHomepageMarkdown(): string {
 
 ## Experience
 
-### Junior Data Engineer — Cyan Group
-- **Location:** Remote, Kuwait
-- **Duration:** January 2026 – Present
-- **Details:** Designing efficient PostgreSQL schemas (via Supabase) to capture complex order workflows, automating data flow between inventory and production stages, and establishing validation rules to ensure accurate real-time tracking for decision-making.
+### Cyan Group (Part-time · Kuwait · Remote — January 2025 – Present)
+
+#### Data Engineer
+- **Duration:** April 2026 – Present
+- **Data Architecture & Modeling:** Designed the end-to-end PostgreSQL data architecture for the native Cyan ERP System, modeling complex printing press order workflows to digitalize company operations.
+- **System Automation & XBRL Reporting:** Engineered automated data-flow pipelines connecting inventory, multi-stage production tracking, and XBRL-compliant financial report generation.
+- **Data Quality Governance & Leadership:** Established production-wide validation rules to ensure real-time, decision-ready data for management, while leading technical architecture decisions and coordinating data standards across the engineering team.
+
+#### Junior Data Engineer
+- **Duration:** January 2025 – April 2026
+- **ERP Data Management:** Managed and maintained daily operational datasets within the company's existing third-party paid ERP service, ensuring accurate tracking across printing press orders, inventory, and production logs.
+- **Data Quality & Validation:** Established baseline data validation and cleaning rules within the legacy ERP workflows to eliminate discrepancies and improve reporting reliability.
+- **Automation & Migration Prep:** Developed Python scripts to automate recurring data exports and reconciliation tasks, while mapping legacy ERP workflows to prepare for the transition to an in-house platform.
 
 ### Data Engineer Intern — Volvo Cars
 - **Location:** Gothenburg, Sweden
@@ -161,10 +170,19 @@ export function getArabicHomepageMarkdown(): string {
 
 ## الخبرات العملية
 
-### مهندس بيانات (Junior Data Engineer) — Cyan Group
-- **الموقع:** الكويت (عن بُعد)
-- **الفترة:** يناير 2026 – الحاضر
-- **التفاصيل:** تصميم مخططات قواعد بيانات PostgreSQL عالية الكفاءة (عبر Supabase) لإدارة تدفقات الطلبات المعقدة، وأتمتة حركة البيانات بين مراحل المخزون والإنتاج، وبناء قواعد التحقق من جودة البيانات.
+### Cyan Group (دوام جزئي · الكويت · عن بُعد — يناير 2025 – الحاضر)
+
+#### مهندس بيانات (Data Engineer)
+- **الفترة:** أبريل 2026 – الحاضر
+- **هندسة ونمذجة البيانات:** تصميم البنية المعمارية الشاملة لبيانات نظام Cyan ERP المحلي باستخدام PostgreSQL، ونمذجة تدفقات طلبات المطبعة المعقدة لرقمنة عمليات الشركة.
+- **أتمتة الأنظمة وتقارير XBRL:** تطوير خطوط تدفق بيانات مؤتمتة تربط بين المخزون، وتتبع مراحل الإنتاج المتعددة، وإنشاء التقارير المالية المتوافقة مع معيار XBRL.
+- **حوكمة جودة البيانات والقيادة التقنية:** وضع قواعد تحقق شاملة على مستوى الإنتاج لضمان بيانات لحظية جاهزة لاتخاذ القرار للإدارة، مع قيادة قرارات البنية التقنية وتنسيق معايير البيانات عبر الفريق الهندسي.
+
+#### مهندس بيانات مبتدئ (Junior Data Engineer)
+- **الفترة:** يناير 2025 – أبريل 2026
+- **إدارة بيانات نظام ERP:** إدارة وصيانة مجموعات البيانات التشغيلية اليومية ضمن نظام ERP المدفوع من طرف ثالث، لضمان دقة تتبع طلبات المطبعة والمخزون وسجلات الإنتاج.
+- **جودة البيانات والتحقق:** تأسيس قواعد أساسية للتحقق من البيانات وتنظيفها ضمن تدفقات نظام ERP القديم للقضاء على التضارب وتحسين موثوقية التقارير.
+- **الأتمتة والتحضير للانتقال:** تطوير نصوص برمجية بلغة Python لأتمتة عمليات تصدير البيانات الدورية والمطابقة، مع توثيق وتحليل تدفقات النظام القديم تمهيداً للانتقال إلى المنصة الداخلية.
 
 ### متدرب هندسة بيانات (Data Engineer Intern) — Volvo Cars (فولفو للسيارات)
 - **الموقع:** غوتنبرغ، السويد

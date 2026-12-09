@@ -50,16 +50,36 @@ collections:
     format: "json"
     slug: "{{fields.company}}"
     identifier_field: "company"
-    summary: "{{fields.jobTitle}} at {{fields.company}}"
+    summary: "{{fields.company}} — {{fields.dateRange}}"
     sortable_fields: ["order", "company"]
     fields:
       - { label: "Order", name: "order", widget: "number", value_type: "int", min: 1 }
-      - { label: "Job Title", name: "jobTitle", widget: "string" }
       - { label: "Company", name: "company", widget: "string" }
+      - { label: "Employment Type", name: "employmentType", widget: "string", required: false, hint: "Optional (e.g., Full-time, Part-time, Internship)." }
       - { label: "Location", name: "location", widget: "string" }
-      - { label: "Date Range", name: "dateRange", widget: "string" }
-      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Date Range", name: "dateRange", widget: "string", hint: "Overall date range at the company (e.g., January 2025 – Present)." }
       - { label: "Company Logo", name: "logo", widget: "image", required: false, media_folder: "/public/images/logos", public_folder: "/images/logos" }
+      - { label: "Job Title (Single Role)", name: "jobTitle", widget: "string", required: false, hint: "Used when the company has a single role. Leave empty if using Career Steps below." }
+      - { label: "Description (Single Role)", name: "description", widget: "text", required: false, hint: "Used when the company has a single role. Leave empty if using Career Steps below." }
+      - { label: "Crossed Out", name: "isCrossedOut", widget: "boolean", default: false, required: false }
+      - label: "Career Steps"
+        name: "steps"
+        label_singular: "Career Step"
+        widget: "list"
+        required: false
+        summary: "{{fields.jobTitle}} ({{fields.dateRange}})"
+        hint: "Add multiple roles or promotions at the same company (most recent first). Leave empty for a single-role entry."
+        fields:
+          - { label: "Job Title", name: "jobTitle", widget: "string" }
+          - { label: "Date Range", name: "dateRange", widget: "string" }
+          - { label: "Employment Type", name: "employmentType", widget: "string", required: false }
+          - { label: "Location", name: "location", widget: "string", required: false }
+          - { label: "Description", name: "description", widget: "text", hint: "Separate paragraphs with a blank line. Start a paragraph with 'Heading: ' to emphasize the lead-in." }
+          - label: "Skills"
+            name: "skills"
+            widget: "list"
+            required: false
+            field: { label: "Skill", name: "skill", widget: "string" }
 
   # ---- Volunteering ----
   - name: "volunteering"

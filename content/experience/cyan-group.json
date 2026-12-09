@@ -1,9 +1,20 @@
 {
   "order": 1,
-  "jobTitle": "Junior Data Engineer",
   "company": "Cyan Group",
-  "location": "Remote, Kuwait",
-  "dateRange": "January 2026 – Present",
-  "description": "Designing efficient PostgreSQL schemas (via Supabase) to capture complex order workflows, automating data flow between inventory and production stages, and establishing validation rules to ensure accurate real-time tracking for decision-making.",
-  "logo": "/images/logos/logo.svg"
+  "employmentType": "Part-time",
+  "location": "Kuwait · Remote",
+  "dateRange": "January 2025 – Present",
+  "logo": "/images/logos/logo.svg",
+  "steps": [
+    {
+      "jobTitle": "Data Engineer",
+      "dateRange": "April 2026 – Present",
+      "description": "Data Architecture & Modeling: Designed the end-to-end PostgreSQL data architecture for the native Cyan ERP System, modeling complex printing press order workflows to digitalize company operations.\n\nSystem Automation & XBRL Reporting: Engineered automated data-flow pipelines connecting inventory, multi-stage production tracking, and XBRL-compliant financial report generation.\n\nData Quality Governance & Leadership: Established production-wide validation rules to ensure real-time, decision-ready data for management, while leading technical architecture decisions and coordinating data standards across the engineering team."
+    },
+    {
+      "jobTitle": "Junior Data Engineer",
+      "dateRange": "January 2025 – April 2026",
+      "description": "ERP Data Management: Managed and maintained daily operational datasets within the company's existing third-party paid ERP service, ensuring accurate tracking across printing press orders, inventory, and production logs.\n\nData Quality & Validation: Established baseline data validation and cleaning rules within the legacy ERP workflows to eliminate discrepancies and improve reporting reliability.\n\nAutomation & Migration Prep: Developed Python scripts to automate recurring data exports and reconciliation tasks, while mapping legacy ERP workflows to prepare for the transition to an in-house platform."
+    }
+  ]
 }

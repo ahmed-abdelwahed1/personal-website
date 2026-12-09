@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
-import ExperienceSection from "@/components/ExperienceSection";
+import ExperienceSection, { type ExperienceItem } from "@/components/ExperienceSection";
 import SkillsSection from "@/components/SkillsSection";
 import VolunteeringSection from "@/components/VolunteeringSection";
 import EducationSection from "@/components/EducationSection";
@@ -73,16 +73,7 @@ export default async function Home() {
     cvFile: string;
   }>("hero.json");
 
-  const experience = await loadJsonDir<{
-    order: number;
-    jobTitle: string;
-    company: string;
-    location: string;
-    dateRange: string;
-    description: string;
-    logo: string;
-    isCrossedOut?: boolean;
-  }>("experience");
+  const experience = await loadJsonDir<ExperienceItem>("experience");
 
   const skills = await loadJsonDir<{
     order: number;

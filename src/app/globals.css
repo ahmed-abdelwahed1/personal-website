@@ -540,11 +540,136 @@ ol {
   color: var(--text-muted);
 }
 
+.experience-description-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .experience-description {
   font-size: var(--fs-body);
   font-weight: 300;
   line-height: 1.65;
   text-align: justify;
+}
+
+.experience-lead {
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Grouped multi-step experience timeline */
+.experience-card--grouped {
+  gap: 16px;
+}
+
+.experience-company-header {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-muted);
+}
+
+.experience-company-header .experience-info h3 {
+  font-size: var(--fs-card-title);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.experience-steps {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2px;
+}
+
+.experience-step {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  column-gap: 16px;
+  align-items: stretch;
+}
+
+.experience-step-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.experience-step-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-top: 7px;
+  flex-shrink: 0;
+  background-color: var(--border-muted);
+  border: 2px solid var(--bg-card);
+  box-shadow: 0 0 0 1px var(--border-muted);
+  transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.experience-step--current .experience-step-dot {
+  background-color: var(--text);
+  box-shadow: 0 0 0 1px var(--text);
+}
+
+.experience-step-line {
+  width: 1.5px;
+  flex: 1;
+  background-color: var(--border-muted);
+  margin-top: 7px;
+  margin-bottom: 1px;
+  border-radius: 1px;
+}
+
+.experience-step-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding-bottom: 24px;
+}
+
+.experience-step--last .experience-step-content {
+  padding-bottom: 0;
+}
+
+.experience-step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.experience-step-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.experience-step-title-group h4 {
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+
+.experience-step-meta {
+  font-size: var(--fs-small);
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.experience-step-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.experience-step-skill {
+  font-size: 11px;
 }
 
 /* ============================================
@@ -1237,8 +1362,17 @@ ol {
   }
 
   /* Experience & projects */
-  .experience-header {
+  .experience-header,
+  .experience-step-header {
     flex-direction: column;
+  }
+
+  .experience-step {
+    column-gap: 12px;
+  }
+
+  .experience-step-content {
+    padding-bottom: 20px;
   }
 
   .experience-date {
