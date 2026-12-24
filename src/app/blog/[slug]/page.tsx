@@ -145,15 +145,6 @@ export default async function BlogPostPage({
 
         <footer className="blog-post-footer">
           <div className="blog-post-divider" />
-          <div className="blog-post-author-box">
-            <p>
-              Written by{" "}
-              <strong>
-                <Link href="/">Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed)</Link>
-              </strong>{" "}
-              — Data Engineer specializing in Python, SQL, and ETL pipelines.
-            </p>
-          </div>
           <Link href="/blog/" className="blog-post-back">
             <FaArrowLeft /> All posts
           </Link>

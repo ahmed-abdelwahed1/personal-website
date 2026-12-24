@@ -1838,19 +1838,6 @@ html body {
   color: var(--text);
 }
 
-.blog-post-author-box {
-  margin-bottom: 20px;
-  font-size: var(--fs-small);
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-
-.blog-post-author-box a {
-  color: var(--text);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 /* ============================================
    ARABIC / RTL LAYOUT SUPPORT
    ============================================ */
