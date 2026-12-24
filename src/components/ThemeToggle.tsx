@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaMoon, FaSun } from "react-icons/fa";
+import { FiGlobe } from "react-icons/fi";
 
 export default function ThemeToggle() {
   const [mounted, setMounted] = useState(false);
@@ -25,17 +26,48 @@ export default function ThemeToggle() {
   const isDark = currentTheme === "dark";
 
   return (
-    <div className="top-controls" role="region" aria-label="Site controls">
-      <Link
-        href={isArabic ? "/" : "/ar/"}
-        className="lang-toggle"
-        lang={isArabic ? "en" : "ar"}
-        dir={isArabic ? "ltr" : "rtl"}
-        aria-label={isArabic ? "Switch to English" : "التبديل إلى اللغة العربية"}
-        title={isArabic ? "Switch to English" : "عرض الموقع باللغة العربية"}
-      >
-        {isArabic ? "EN" : "ع"}
-      </Link>
+    <div className="top-controls" role="region" aria-label="Site controls" dir="ltr">
+      <nav className="lang-switcher" aria-label="Language">
+        <FiGlobe className="lang-switcher-icon" aria-hidden="true" />
+        <div className="lang-switcher-options">
+          <Link
+            href="/"
+            className={`lang-option lang-option-en${!isArabic ? " is-active" : ""}`}
+            lang="en"
+            dir="ltr"
+            aria-current={!isArabic ? "page" : undefined}
+            aria-label="English"
+            title="Switch to English"
+          >
+            {!isArabic && (
+              <motion.span
+                layoutId="lang-active-pill"
+                className="lang-option-bg"
+                transition={{ type: "spring", stiffness: 420, damping: 32 }}
+              />
+            )}
+            <span className="lang-option-label">EN</span>
+          </Link>
+          <Link
+            href="/ar/"
+            className={`lang-option lang-option-ar${isArabic ? " is-active" : ""}`}
+            lang="ar"
+            dir="rtl"
+            aria-current={isArabic ? "page" : undefined}
+            aria-label="العربية"
+            title="عرض الموقع باللغة العربية"
+          >
+            {isArabic && (
+              <motion.span
+                layoutId="lang-active-pill"
+                className="lang-option-bg"
+                transition={{ type: "spring", stiffness: 420, damping: 32 }}
+              />
+            )}
+            <span className="lang-option-label">العربية</span>
+          </Link>
+        </div>
+      </nav>
 
       {!mounted ? (
         <div className="theme-toggle-placeholder" />
@@ -45,8 +77,8 @@ export default function ThemeToggle() {
           className="theme-toggle"
           aria-label="Toggle Theme"
           title={`Switch to ${isDark ? "light" : "dark"} mode`}
-          whileHover={{ scale: 1.1 }}
-          whileTap={{ scale: 0.92 }}
+          whileHover={{ scale: 1.06 }}
+          whileTap={{ scale: 0.94 }}
         >
           <AnimatePresence mode="wait">
             <motion.div

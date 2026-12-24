@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 const SITE_URL = "https://ahmedabdelwahed.me";
 
 export const metadata: Metadata = {
-  title: "Blog — Data Engineering, Python & ETL Tutorials",
+  title: "Blog",
   description:
     "Technical blog by Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed) — articles on data engineering, Python, SQL optimization, ETL pipelines, and building practical software.",
   alternates: {

@@ -31,7 +31,7 @@ const DISPLAY_NAME = "Ahmed Abdelwahed";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${DISPLAY_NAME} | Data Engineer — ${FULL_NAME}`,
+    default: `${DISPLAY_NAME} | Data Engineer`,
     template: `%s — ${DISPLAY_NAME}`,
   },
   description:
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
     alternateLocale: ["ar_EG"],
     url: `${SITE_URL}/`,
     siteName: DISPLAY_NAME,
-    title: `${DISPLAY_NAME} | Data Engineer — ${FULL_NAME}`,
+    title: `${DISPLAY_NAME} | Data Engineer`,
     description:
       "Official portfolio of Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed), Data Engineer specializing in Python, SQL, ETL pipelines, and data architecture.",
     images: [
@@ -97,7 +97,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${DISPLAY_NAME} | Data Engineer — ${FULL_NAME}`,
+    title: `${DISPLAY_NAME} | Data Engineer`,
     description:
       "Official portfolio of Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed), Data Engineer specializing in Python, SQL, ETL pipelines, and data architecture.",
     creator: "@BinShehata",

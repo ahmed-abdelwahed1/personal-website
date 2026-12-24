@@ -16,7 +16,7 @@ const SITE_URL = "https://ahmedabdelwahed.me";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "أحمد عبدالواحد | مهندس بيانات — Ahmed Abdelwahed",
+    absolute: "أحمد عبدالواحد | مهندس بيانات",
   },
   description:
     "الموقع الرسمي لـ أحمد شحاتة سعيد عبدالواحد (أحمد عبدالواحد / أحمد شحاته / أحمد عبد الواحد)، مهندس بيانات متخصص في هندسة البيانات، بايثون (Python)، قواعد البيانات SQL، وبناء أنظمة خطوط أنابيب البيانات ETL. خبرة عملية في Cyan Group وتدريب سابق في شركة فولفو للسيارات (Volvo Cars) بالسويد.",

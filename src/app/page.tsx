@@ -15,7 +15,9 @@ import { getAllPosts } from "@/lib/blog";
 const SITE_URL = "https://ahmedabdelwahed.me";
 
 export const metadata: Metadata = {
-  title: "Ahmed Abdelwahed | Data Engineer — Ahmed Shehata Said Abdelwahed",
+  title: {
+    absolute: "Ahmed Abdelwahed | Data Engineer",
+  },
   description:
     "Official portfolio of Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed / أحمد شحاتة سعيد عبدالواحد), Data Engineer at Cyan Group and former Data Engineering Intern at Volvo Cars. Specializing in Python, SQL, ETL pipelines, and data architecture.",
   alternates: {
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
     alternateLocale: ["ar_EG"],
     url: `${SITE_URL}/`,
     siteName: "Ahmed Abdelwahed",
-    title: "Ahmed Abdelwahed | Data Engineer — Ahmed Shehata Said Abdelwahed",
+    title: "Ahmed Abdelwahed | Data Engineer",
     description:
       "Official portfolio of Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed), Data Engineer specializing in Python, SQL, ETL pipelines, and data architecture.",
     firstName: "Ahmed",
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ahmed Abdelwahed | Data Engineer — Ahmed Shehata Said Abdelwahed",
+    title: "Ahmed Abdelwahed | Data Engineer",
     description:
       "Official portfolio of Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed), Data Engineer specializing in Python, SQL, ETL pipelines, and data architecture.",
     creator: "@BinShehata",
