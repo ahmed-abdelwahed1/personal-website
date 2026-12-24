@@ -12,7 +12,7 @@ tags:
   - Climate
   - Cairo
 ---
-Weather trapped Cairo's pollution on 24 December 2026; lost trees did not cause it. But the city met that weather after losing more than two million square metres of public green space between 2006 and 2020. This article asks what the missing vegetation could have changed, and whether the projects that replaced it count as development. It uses only peer-reviewed studies, one labelled preprint, official bodies and original data.
+Weather trapped Cairo's pollution on 24 December 2026; lost trees did not cause it. But the city met that weather after losing more than two million square metres of public green space between 2006 and 2020. This article asks what the missing vegetation could have done for the air people breathe and the heat they feel, and whether the projects that replaced it count as development. It uses only peer-reviewed studies, one labelled preprint, official bodies and original data.
 
 ## A day of trapped air
 
@@ -65,21 +65,36 @@ Satellite analysis for this article adds the years to 2026 and shows where the c
 
 *Figure 7. Nasr City: buildings and paved plots on former park land. Red outlines mark vegetation lost between 2017 and 2026, about 3 hectares in each view. Imagery: Esri World Imagery Wayback, DigitalGlobe (2015) and Maxar (2025).*
 
-## What vegetation could have changed that day
+## What greenery does to polluted air
 
-Trees would not have broken the high-pressure system or taken Cairo off the ranking. Their benefit is local, and depends on where they stand.
+Greenery cleans air in two ways: leaves catch particles, and dense planting stands between people and traffic. How much this helps depends on where the plants are.
 
-**Beside busy roads: a likely gain.** A field study near a Los Angeles freeway measured pollution in calm, stable air, the kind that causes Cairo's episodes. There, a barrier of vegetation alone left 10–24% less pollution within 160 m than a wall combined with plants ([Ranasinghe 2019](https://doi.org/10.1016/j.scitotenv.2018.12.159)). The study had no bare road for comparison, so it shows that plants work in still air, not the full size of the gain.
+**Leaves catch dust, and Cairo has plenty of it.** In a 2010 study of five sites across Greater Cairo, soil dust made up 46% of coarse particles (PM10) in summer and 27% in autumn. Its share of the finer and more harmful PM2.5 was smaller, at 17% and 6% ([World Bank 2013](https://documents1.worldbank.org/curated/en/972321468021568180/pdf/730740ESW0P09700Final0April02202013.pdf)). In Sohag, also a dry Egyptian city, leaves of 27 plant species held an average of 13.3 grams of particles per square metre, four times the load at cleaner reference sites ([El-Khatib 2011](https://doi.org/10.21608/JESJ.2011.189119)). That shows what leaves hold, not how much cleaner the air became.
 
-**Across the whole city: very little.** A UK model found that existing urban vegetation lowers average PM2.5 by about 1% ([Nemitz 2020](https://doi.org/10.1098/rsta.2019.0320)). On a day near 338 on the index, 1% is not a rescue.
+**Beside open main roads: the strongest case.** A review of studies found that most planted barriers beside open roads cut pollution behind them by 15–60%. They worked best when thick, dense and tall ([Abhijith 2017](https://doi.org/10.1016/j.atmosenv.2017.05.014)). They can also work in still air, the kind that causes Cairo's episodes. Near a Los Angeles freeway in calm, stable conditions, a barrier of plants alone left 10–24% less pollution within 160 m than a wall combined with plants ([Ranasinghe 2019](https://doi.org/10.1016/j.scitotenv.2018.12.159)). That study had no bare road for comparison, so it does not give the full size of the gain.
 
-**In narrow streets: sometimes harmful.** A dense canopy can hold exhaust at breathing height. A study in Qatar found that hedges cut roadside PM2.5 while trees raised it ([Mogra and Khamidi 2024](https://doi.org/10.3390/buildings14051388), not read in full). The right plant in the wrong street makes the air worse.
+**This is also where Cairo lost much of its green.** The maps above show the losses in Heliopolis and Nasr City running along main roads. Not every lost strip was dense enough to act as a barrier. Where it was, people beside the road probably lost some protection from exhaust.
 
-**For heat: the strongest case, mainly in summer.** In a simulation of downtown Cairo, 50% tree cover cut the summer temperature that people feel by up to 6.5 °C. Air temperature barely moved. In January the gain was only 0.3–0.6 °C ([Abdelmejeed and Gruehn 2024](https://doi.org/10.1007/s43621-024-00247-w)). So lost trees do not explain a 31 °C December day, but they will be missed in July.
+**In closed-in streets: hedges help, trees can harm.** Between tall buildings, a canopy can hold exhaust at breathing height. In the same review, most studies found 20–96% more pollution in such streets with trees than without. Three studies found that hedges cut it by 24–61% on the pavement, though one model found an increase. Simulations closer to home show smaller effects:
+
+- **New Cairo:** hedges cut traffic PM2.5 by 3–12% in a housing area, while trees changed it by anything from −8% to +18% ([Mansour 2025](https://doi.org/10.13189/cea.2025.130634)).
+- **Central Doha:** trees raised roadside PM2.5 by 6–30%, while hedges changed it by about 2% either way ([Mogra and Khamidi 2024](https://doi.org/10.3390/buildings14051388)).
+
+**Across a whole city: very little.** A UK model found that existing urban vegetation lowers average PM2.5 by about 1%. Turning half of the open urban green space into forest would remove only another 1% ([Nemitz 2020](https://doi.org/10.1098/rsta.2019.0320)). Records from 2,615 monitoring stations in Europe and the United States agree: a typical step up in green space (one standard deviation) went with 0.8% less pollution, too small to tell apart from zero ([Venter 2024](https://doi.org/10.1073/pnas.2306200121)). Those cities have much cleaner air than Cairo, so the effect here could differ.
+
+![Range chart: planted barriers beside open roads cut pollution by 15 to 60%, trees in built-up streets raise it by 20 to 96%, and all urban plants in the UK cut it by 1%](/images/uploads/cairo-canopy-air-effect-of-plants.png)
+
+*Figure 8. Change in air pollution with plants compared with none. Bars run from the lowest to the highest reported value. The studies cover different pollutants and methods, so compare the direction more than the exact size. Data: Abhijith 2017; Mansour 2025; Mogra and Khamidi 2024 (changes calculated from its mean values); Nemitz 2020.*
+
+**So what about 24 December?** The old green cover would not have broken the high-pressure system or taken Cairo off the ranking. On a day near 338 on the index, 1% is not a rescue. The likely loss is local: more exhaust reaching people who walk, wait and live beside main roads that once had dense planting. Nobody measured it that day, so its size is unknown.
+
+## What greenery does to heat
+
+**The benefit is large, but mainly in summer.** In a simulation of downtown Cairo, 50% tree cover cut the summer temperature that people feel by up to 6.5 °C. Air temperature barely moved. In January the gain was only 0.3–0.6 °C ([Abdelmejeed and Gruehn 2024](https://doi.org/10.1007/s43621-024-00247-w)). So lost trees do not explain a 31 °C December day, but they will be missed in July.
 
 ![Line chart: more tree cover cuts felt temperature by up to 6.5 °C, while air temperature changes by 0.12 °C](/images/uploads/cairo-canopy-felt-temperature.png)
 
-*Figure 8. Largest summer cut in felt temperature in two downtown streets, by tree coverage. Simulated for 1 July 2020. Data: Abdelmejeed and Gruehn 2024.*
+*Figure 9. Largest summer cut in felt temperature in two downtown streets, by tree coverage. Simulated for 1 July 2020. Data: Abdelmejeed and Gruehn 2024.*
 
 ## A hotter surface under the city
 
@@ -87,7 +102,7 @@ Summer surface temperature across Greater Cairo rose from 31.3 °C in 1986 to 36
 
 ![Dot chart of mean summer surface temperature in 1986 and 2017 for five parts of Greater Cairo](/images/uploads/cairo-canopy-surface-temperature.png)
 
-*Figure 9. Mean summer surface temperature in Greater Cairo, May to August, from Landsat. This is the heat of the ground and roofs, not of the air. Data: Abd-Elmabod et al. 2022.*
+*Figure 10. Mean summer surface temperature in Greater Cairo, May to August, from Landsat. This is the heat of the ground and roofs, not of the air. Data: Abd-Elmabod et al. 2022.*
 
 ## Is this development?
 
@@ -113,11 +128,11 @@ The authorities now recognise what green space is worth. Cairo Governorate launc
 1. **Cut emissions first.** Traffic, open burning and dust fill the air that the weather then traps.
 2. **Publish the balance.** Every road project should report trees lost, trees replaced nearby, and traffic measured before and after.
 3. **Replace shade where it was lost.** Count canopy area in the same district, not seedlings nationwide.
-4. **Plant by street type.** Use dense hedges beside main roads and open canopies in narrow streets.
+4. **Plant by street type.** Beside open main roads, plant thick, dense barriers. In narrow streets, use low hedges and keep tree canopies open, so that exhaust can escape.
 
 ## What this article cannot show
 
-- No study has measured how much cleaner Cairo's air would have been on 24 December with its former tree cover. The estimates here come from other cities and from models.
+- No study has measured how much cleaner Cairo's air would have been on 24 December with its former tree cover. The estimates here come from other cities and from models. The New Cairo simulation covers one windy spring day, not the still air of 24 December.
 - The environment agency's forecast page was read on 24 December but shows no date of its own. High pressure is the expected explanation for the trapped air, but no official text confirming it for this date was found.
 - The 31 °C is one reading at 14:00, not the day's official maximum. NASA's values describe a wide area and can read lower than a station, so the comparison supports a record but does not prove one.
 - The temperature series covers 45 past years, not 50, because it starts in 1981.
@@ -130,12 +145,16 @@ The authorities now recognise what green space is worth. Cairo Governorate launc
 
 - Abd-Elmabod et al. 2022. Past and future impacts of urbanisation on land surface temperature in Greater Cairo over a 45 year period. [doi.org/10.1016/j.ejrs.2022.10.001](https://doi.org/10.1016/j.ejrs.2022.10.001)
 - Abdelmejeed and Gruehn 2024. Optimizing an efficient urban tree strategy: a case study of Cairo. [doi.org/10.1007/s43621-024-00247-w](https://doi.org/10.1007/s43621-024-00247-w)
+- Abhijith et al. 2017. Air pollution abatement performances of green infrastructure in open road and built-up street canyon environments: a review. [doi.org/10.1016/j.atmosenv.2017.05.014](https://doi.org/10.1016/j.atmosenv.2017.05.014)
 - Aboel Fetouh et al. 2013. Annual patterns of atmospheric pollutions and episodes over Cairo Egypt. [doi.org/10.1155/2013/984853](https://doi.org/10.1155/2013/984853) (abstract only)
 - Aly and Dimitrijevic 2022. Public green space quantity and distribution in Cairo, Egypt. [doi.org/10.1186/s44147-021-00067-z](https://doi.org/10.1186/s44147-021-00067-z)
+- El-Khatib et al. 2011. Leaf geometric design of urban trees: potentiality to capture airborne particle pollutants. [doi.org/10.21608/JESJ.2011.189119](https://doi.org/10.21608/JESJ.2011.189119)
+- Mansour et al. 2025. Modeling the impact of green infrastructure and wind flow on heavy traffic-related PM2.5 dispersion in New Cairo government housing areas. [doi.org/10.13189/cea.2025.130634](https://doi.org/10.13189/cea.2025.130634)
 - Marey et al. 2010. Study of the formation of the "black cloud" and its dynamics over Cairo, Egypt. [doi.org/10.1029/2010JD014384](https://doi.org/10.1029/2010JD014384) (abstract only)
-- Mogra and Khamidi 2024. Applicability of vegetation to reduce traffic-borne PM2.5 concentration in roadside user zones: the case of central Doha, Qatar. [doi.org/10.3390/buildings14051388](https://doi.org/10.3390/buildings14051388) (abstract only)
+- Mogra and Khamidi 2024. Applicability of vegetation to reduce traffic-borne PM2.5 concentration in roadside user zones: the case of central Doha, Qatar. [doi.org/10.3390/buildings14051388](https://doi.org/10.3390/buildings14051388)
 - Nemitz et al. 2020. Potential and limitation of air pollution mitigation by vegetation. [doi.org/10.1098/rsta.2019.0320](https://doi.org/10.1098/rsta.2019.0320)
 - Ranasinghe et al. 2019. Effectiveness of vegetation and sound wall-vegetation combination barriers on pollution dispersion from freeways. [doi.org/10.1016/j.scitotenv.2018.12.159](https://doi.org/10.1016/j.scitotenv.2018.12.159)
+- Venter et al. 2024. Reassessing the role of urban green space in air pollution control. [doi.org/10.1073/pnas.2306200121](https://doi.org/10.1073/pnas.2306200121)
 
 **Preprint, not yet peer reviewed**
 
@@ -145,6 +164,7 @@ The authorities now recognise what green space is worth. Cairo Governorate launc
 
 - Cairo Governorate 2026; State Information Service 2026; Egyptian Environmental Affairs Agency, air quality forecast, read 24 December 2026
 - United Nations 2025. The World's Cities in 2025, data booklet
+- World Bank 2013. For Better or for Worse: Air Pollution in Greater Cairo, sector note
 - World Bank 2014. Cairo Traffic Congestion Study, executive summary
 - World Bank 2019. Heger et al., Motor Vehicle Density and Air Pollution in Greater Cairo
 - World Meteorological Organization, World Weather Information Service: Cairo, read 24 December 2026
