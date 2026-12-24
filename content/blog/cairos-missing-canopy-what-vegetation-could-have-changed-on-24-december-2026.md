@@ -5,6 +5,7 @@ date: 2026-12-24
 excerpt: Weather trapped Cairo's pollution on 24 December 2026, not lost trees.
   But satellite data shows where the city lost its green cover, and studies show
   what that cover could have changed.
+coverImage: /images/uploads/hand_lifting_tree_from_row_94266bfb.jpg
 tags:
   - Data Science
   - Remote Sensing
