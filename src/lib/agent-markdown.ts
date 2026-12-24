@@ -1,8 +1,15 @@
+import cairoCanopyRaw from "@content/blog/cairos-missing-canopy-what-vegetation-could-have-changed-on-24-december-2026.md";
 import howToEmailRaw from "@content/blog/how-to-create-a-free-professional-email-with-improvmx-and-gmail.md";
 import improveRuffRaw from "@content/blog/improve-python-code-quality-with-ruff.md";
 import buildingEtlRaw from "@content/blog/building-etl-pipelines.md";
 
 const rawPosts: Record<string, { raw: string; title: string; date: string; excerpt: string }> = {
+  "cairos-missing-canopy": {
+    raw: cairoCanopyRaw,
+    title: "Cairo's Missing Canopy: What Vegetation Could Have Changed on 24 December 2026",
+    date: "2026-12-24",
+    excerpt: "Weather trapped Cairo's pollution on 24 December 2026, not lost trees. But satellite data shows where the city lost its green cover, and studies show what that cover could have changed.",
+  },
   "how-to-create-a-free-professional-email-with-improvmx-and-gmail": {
     raw: howToEmailRaw,
     title: "How to Create a Free Professional Email with ImprovMX and Gmail",
@@ -129,6 +136,7 @@ export function getHomepageMarkdown(): string {
 
 ## Blog Posts
 
+- [Cairo's Missing Canopy: What Vegetation Could Have Changed on 24 December 2026](https://ahmedabdelwahed.me/blog/cairos-missing-canopy/) (2026-12-24)
 - [How to Create a Free Professional Email with ImprovMX and Gmail](https://ahmedabdelwahed.me/blog/how-to-create-a-free-professional-email-with-improvmx-and-gmail/) (2026-04-05)
 - [Building Robust ETL Pipelines with Python](https://ahmedabdelwahed.me/blog/building-etl-pipelines/) (2026-01-01)
 - [Improve Python Code Quality with Ruff](https://ahmedabdelwahed.me/blog/improve-python-code-quality-with-ruff/) (2025-01-08)
@@ -212,6 +220,11 @@ export function getBlogIndexMarkdown(): string {
 Articles by Ahmed Shehata Said Abdelwahed (Ahmed Abdelwahed) on data engineering, Python, ETL pipelines, and software development.
 
 ## Posts
+
+### Cairo's Missing Canopy: What Vegetation Could Have Changed on 24 December 2026
+- **Date:** 2026-12-24
+- **URL:** https://ahmedabdelwahed.me/blog/cairos-missing-canopy/
+- **Excerpt:** Weather trapped Cairo's pollution on 24 December 2026, not lost trees. But satellite data shows where the city lost its green cover, and studies show what that cover could have changed.
 
 ### How to Create a Free Professional Email with ImprovMX and Gmail
 - **Date:** 2026-04-05
